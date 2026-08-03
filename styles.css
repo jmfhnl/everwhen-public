@@ -1,11 +1,15 @@
 :root {
   color-scheme: light dark;
-  --canvas: #f5f1e8;
-  --ink: #171714;
-  --quiet: #5d5a53;
-  --surface: #e9e3d8;
-  --accent: #3157d5;
-  --focus: #123fb9;
+  --canvas: #eee8db;
+  --paper: #fbf7ee;
+  --ink: #21332a;
+  --quiet: #58665d;
+  --surface: #e3dacb;
+  --evergreen: #2f6a52;
+  --canopy: #33573f;
+  --on-canopy: #f7f0e3;
+  --clay: #bc7151;
+  --focus: #1d4d39;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
 }
 * { box-sizing: border-box; }
@@ -18,69 +22,95 @@ body {
   line-height: 1.58;
   text-align: start;
 }
-main, footer, .languages { width: min(100% - 40px, 720px); margin-inline: auto; }
+main, footer, .languages { width: min(100% - 40px, 760px); margin-inline: auto; }
+main { padding-block-start: 72px; }
 header {
-  width: min(100% - 40px, 960px);
-  margin-inline: auto;
-  padding-block: 28px 72px;
+  width: 100%;
+  margin: 0;
+  padding: 18px max(20px, calc((100% - 960px) / 2));
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  background: var(--canopy);
+  color: var(--on-canopy);
 }
 .skip-link {
   position: absolute;
   inset-block-start: 8px;
   inset-inline-start: 8px;
   padding: 10px 14px;
-  background: var(--ink);
-  color: var(--canvas);
+  background: var(--paper);
+  color: var(--ink);
   transform: translateY(-180%);
-  z-index: 2;
+  z-index: 3;
+  border: 2px solid var(--focus);
+  border-radius: 6px;
 }
 .skip-link:focus { transform: none; }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  color: var(--ink);
-  font-size: 19px;
-  font-weight: 700;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--on-canopy);
   text-decoration: none;
 }
+.brand-name {
+  font-family: ui-serif, "New York", Georgia, serif;
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -.02em;
+}
+.mark-tile {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  background: var(--on-canopy);
+  border-radius: 12px;
+}
 .mark {
-  width: 30px;
-  height: 30px;
-  border: 3px solid var(--ink);
-  border-block-start-color: transparent;
-  border-radius: 50%;
-  position: relative;
-  transform: rotate(22deg);
+  width: 29px;
+  height: 29px;
+  display: block;
+  overflow: visible;
 }
-.mark::after {
-  content: "";
-  position: absolute;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  inset-inline-end: -2px;
-  inset-block-start: -1px;
+.mark-plate { fill: var(--evergreen); }
+.mark-gnomon { fill: var(--paper); }
+.mark-sun-path {
+  fill: none;
+  stroke: var(--evergreen);
+  stroke-width: 4;
+  stroke-linecap: round;
 }
-nav { display: flex; gap: 18px; flex-wrap: wrap; }
-a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
-nav a { color: var(--quiet); font-size: 15px; font-weight: 600; }
-[aria-current="page"] { color: var(--ink); text-decoration-thickness: 2px; }
+.mark-sun { fill: var(--clay); }
+nav { display: flex; gap: 10px; flex-wrap: wrap; }
+a { color: var(--evergreen); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+nav a {
+  min-height: 44px;
+  padding-inline: 5px;
+  display: inline-flex;
+  align-items: center;
+  color: color-mix(in srgb, var(--on-canopy) 78%, var(--canopy));
+  font-size: 15px;
+  font-weight: 650;
+}
+nav [aria-current="page"] { color: var(--on-canopy); text-decoration-thickness: 2px; }
 a:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 4px;
-  border-radius: 2px;
+  border-radius: 4px;
 }
+header a:focus-visible { outline-color: var(--on-canopy); }
 h1 {
   max-width: 680px;
   margin: 0 0 18px;
-  font-size: clamp(38px, 8vw, 64px);
-  line-height: 1.04;
+  font-family: ui-serif, "New York", Georgia, serif;
+  font-size: clamp(40px, 7.5vw, 62px);
+  font-weight: 650;
+  line-height: 1.06;
 }
 .lede {
   max-width: 640px;
@@ -97,7 +127,7 @@ h2 { margin: 50px 0 10px; font-size: 25px; line-height: 1.2; }
   margin-block: 32px;
   padding: 22px 24px;
   background: var(--surface);
-  border-inline-start: 3px solid var(--accent);
+  border-inline-start: 3px solid var(--evergreen);
 }
 .callout p { margin-block: 4px 0; }
 .languages { margin-block-start: 64px; }
@@ -112,23 +142,31 @@ footer {
   font-size: 14px;
 }
 @media (max-width: 620px) {
-  header { align-items: flex-start; padding-block-end: 48px; }
-  nav { justify-content: flex-end; }
+  main { padding-block-start: 52px; }
+  header { align-items: flex-start; flex-direction: column; gap: 8px; }
+  nav { width: 100%; justify-content: flex-start; gap: 6px; }
   .languages ul { columns: 1; }
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --canvas: #11110f;
-    --ink: #f4f1e9;
-    --quiet: #beb9af;
-    --surface: #232320;
-    --accent: #9aafff;
-    --focus: #c5d0ff;
+    --canvas: #171f1b;
+    --paper: #1e2b23;
+    --ink: #f1e9da;
+    --quiet: #b6bcaf;
+    --surface: #26332a;
+    --evergreen: #8ebb9e;
+    --canopy: #25422f;
+    --on-canopy: #f7f0e3;
+    --clay: #d99172;
+    --focus: #b8d8c2;
   }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
 @media (forced-colors: active) {
-  .mark { border-color: CanvasText; border-block-start-color: transparent; }
+  .mark-tile { border: 1px solid CanvasText; }
+  .mark-plate, .mark-sun { fill: CanvasText; }
+  .mark-gnomon { fill: Canvas; }
+  .mark-sun-path { stroke: CanvasText; }
 }
