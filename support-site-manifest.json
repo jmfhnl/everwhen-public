@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "localizationManifestSHA256": "83b5bb65853dfbd047b315fbea024f7f0540544c458bb1a7858282856d21af70",
-  "sharedContentSHA256": "b8c69821f00ad41d2634c5caaca41a2346a607fc1779085b4bf30436fb0e663f",
-  "sourcePairSHA256": "a5c11beb883c66c65a3c31095314beb26a3715316e80a9ef09c46aee99c7b5b7",
+  "localizationManifestSHA256": "1a5b7e260b631d65e4714e152305f56b860dbba889a6355afa0d361209745cfc",
+  "sharedContentSHA256": "d4269e31c119da5b85321e7a908e801f41dbb049c0680520711782844f597203",
+  "sourcePairSHA256": "2ad280de4d92781ed1b8f6b44afe5abfbf3612e9c133b27e206da2635baf5e92",
   "contentSHA256ByLocale": {
-    "en-US": "4735400db55dc3c04a7be282baf491597bc3127434fdb6e914ad4592fd2cc22e",
-    "nl-NL": "61da9eaf00a3a3c866b98566609150573e98f7e320b09a35c1e8c23e057b655d",
-    "ar-SA": "22b0fad39ae16345c5a0a26bd9f3868c597fa2457e746462b178a750843258d8",
-    "zh-Hans": "6d0c6c7de01ae9f4616e2a70831709769de172c5edccef3f3c477d61634a3f21",
-    "zh-Hant": "4121b56180c485f184a8850c7baf6d47c1e4ecc50b8cf96d0034e57152836561",
-    "fr-FR": "1cc8bacf1e2d592305ab6722a1893af6210b8ea5d5fff85de21e29426609ff4b",
-    "de-DE": "ccf2b4cbcb2625c04ed3a1f91cc69f3e49c38f9ddad102b154bef570b1334956",
-    "id": "20b1fd54cb171294109af39b2b0d1aa0463d7c5d98142d350c4008c955660246",
-    "it": "003cfcb370a2911c1e21e1131b3ddeca0afa763d6cde9483cadebec30b920ea1",
-    "ja": "53aef4b18654be115e2fa705485eab5ac62cb4514e563c74a86fed941c0d3f15",
-    "ko": "b695833971903be993dee5e6c9f589e809bee85c60599cfd141f8aa284528f33",
-    "pt-BR": "37764124311f4014b6d732c0a0ebc38b6bc02cee30531acf4c79f5c7307882f4",
-    "es-MX": "de2423848f625a89e03c3279fcfc330d1f62105e5ad6d7ea3bc15fedd5ef4816",
-    "es-ES": "865cba00b5addc231a3a75ee581ef17350dd8abff796a47f17a7221042c4bd07",
-    "hi": "08c34a8039ca1ba5c76d1533d5a662fcdc6804a16d8a30a5208e3e6b4e9ff124",
-    "ru": "e6a180f72e339d3ccb4b96bfd580f00f25eaeed0a632c35a492536b0eadc7451",
-    "pl": "5e6fe03e3f5712d45c76ed2c6f2ba92ecc04cab9f69c796dc5db5ed8e81f58ba",
-    "th": "2c77ba7c5428a1a3ea581669da2c95ee93b66c3a94618d53b721c9f37dfd77ac",
-    "vi": "c0f13007e3f2ba363a3463ba07869059f3278c8bf0e322b2e0012aff3bd322b4",
-    "tr": "c22e7bd3b45f78e4d113ba8a36f5d625ed5147478444e2d78515172f970c82c6",
-    "he": "9467bbfa17ed7b3c3d365677536727c0c2399765ffe53175f0ed7e8e7d55ef51",
-    "pt-PT": "072aa77d364ff8d4b1de4b80272c817e3f341368f126c0c21d02b1870c448b87"
+    "en-US": "923613bd9130dcbf072376661a8b3b5d15e35fac2fdc7ae9d89097b7f6ca7496",
+    "nl-NL": "3ca3d2de65cf55cb26f80f2e67e5693ee461fdbbb0cb5d93855d2417c02330de",
+    "ar-SA": "6335d4f75ddd741929af4d50e6a66922f563b247d40d4de5eef3da9b3d03555a",
+    "zh-Hans": "ff24a3b2e1a2f7ed74bbc010b48c15c882ef2cc9f93bac79ff6bfe18085609cb",
+    "zh-Hant": "588acd6cab879526cff086fe190f92f409dd5f287f3dedf9d90ad49e9f1117f9",
+    "fr-FR": "f11479a079b761bfe55b2acf6e62f7847ba73e485db8b3a8724c0376bfaf308d",
+    "de-DE": "dbd2e50c8c90d5641060bcdd5aebf4fca6aab5e88020b45c710a88f75c3b959e",
+    "id": "2371ed5e1b57f0343652d2bbfa7407665aefa612d141811038c8e37bec080317",
+    "it": "41df66fae4b8d7cab38f7876f38eae45651eb706bd45cc806702c0da33715a44",
+    "ja": "0302a7d76cd99ff310c5b8b95db4eaea4a79d7f8b92967cc8fbd1a119811ba7d",
+    "ko": "75c43346eb883e2a8e5d1a85363527ba8ad9e8b0e6652cd8ab3550d3cb76c8d6",
+    "pt-BR": "192c6827302db4416ea393346ac0573c1486338d7ef916ab9961190d38f2f249",
+    "es-MX": "b769fcde3c66d44f8ccf66621c0b6f9b2b9a7eda6b611e8d2ec8a2003b9f2fc6",
+    "es-ES": "bdba1257bc1d8653181ecba5006450836bd6d2d79111d68b612e1a2698a9e5b1",
+    "hi": "a53845835e30bcff9e7c2536cecf409a96f33abcce0fa343adffb5cfb475e6de",
+    "ru": "eaeb511448aecad82f69f3fb16282b2908c1ce6b15e9e7905b1b57dc84276bb6",
+    "pl": "96572dc124020f0cc2c2bb36b16c6b0a1a365c1db151743275e9ae1ffd81c8b9",
+    "th": "de12d8a3dc07bca9c184f14fdc656fc8ca65ed40da55f9b8aa9a844706573471",
+    "vi": "8fe7edcac85108da2b38b82f59e30dc515d8bda45b7650d8ad0ef35fd21a07ac",
+    "tr": "d0416aa881cfc04fb9dc4db51c9510267d44622285fdf9ac7039100cce129942",
+    "he": "6c2b249c02e6627e1a3c893d1fb3dd9171aac222591a9636a028a06477381dc4",
+    "pt-PT": "556d0b40a0de7b7f2acd5efa7f535336ad476fa52ad93dc3edb65633486876f9"
   },
   "pages": [
     {
@@ -53,7 +53,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/en-US/privacy-policy.html",
       "lang": "en-US",
       "dir": "ltr",
-      "sha256": "3b9f3ace2eea5a75f4ed5ccebb409e4461341f88dce47cdfb16236a849834913"
+      "sha256": "b35bfe0794a2ef6d1731685805c902c96d2832c65051ebca2ef4c60598610bb7"
     },
     {
       "locale": "nl-NL",
@@ -80,7 +80,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/nl-NL/privacy-policy.html",
       "lang": "nl-NL",
       "dir": "ltr",
-      "sha256": "7d4443fe146531e908fe90a54f85d79bc1d7c75ac1cbb9e506cca459207395ed"
+      "sha256": "30117807339a22490993a423b7c2eb7afe3ef254a8b62119cbc111719f2db7a7"
     },
     {
       "locale": "ar-SA",
@@ -107,7 +107,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/ar-SA/privacy-policy.html",
       "lang": "ar-SA",
       "dir": "rtl",
-      "sha256": "f0b51780f0c37a13b80d5c84b43494723a84fd1932ebe2217cd9cd93c04bebf0"
+      "sha256": "d0056d5ebf8cbfe2c5b71d56d1c14d701f8c5dc8a584ef5dfd8c9f7f85dd22b0"
     },
     {
       "locale": "zh-Hans",
@@ -134,7 +134,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/zh-Hans/privacy-policy.html",
       "lang": "zh-Hans",
       "dir": "ltr",
-      "sha256": "7e43862b0fb4a4fdd4cab6dccee15033908ee80e17bf8a09c6ad2b3016d501b5"
+      "sha256": "3d1a339014b4a237c5397fbe806a9159810e43f372c7332aa069a6c5703c78e3"
     },
     {
       "locale": "zh-Hant",
@@ -161,7 +161,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/zh-Hant/privacy-policy.html",
       "lang": "zh-Hant",
       "dir": "ltr",
-      "sha256": "584cd19b40adf5216a38fca6bb4d5ab0d8d07917aa9ed6f868e300ee4f07a931"
+      "sha256": "5bb0f8305703e464abd0126d4297d649ac26e8870cf39afa60f49ac1cdae2833"
     },
     {
       "locale": "fr-FR",
@@ -188,7 +188,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/fr-FR/privacy-policy.html",
       "lang": "fr-FR",
       "dir": "ltr",
-      "sha256": "6af960a2c21bbba622570af586eb840c6fdf1c8ce3fb79542bcf0acb17491d30"
+      "sha256": "e4ea150d2ddbdec1cf63759bfc0097430b4dc981205dac6257738d1df742cfc5"
     },
     {
       "locale": "de-DE",
@@ -215,7 +215,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/de-DE/privacy-policy.html",
       "lang": "de-DE",
       "dir": "ltr",
-      "sha256": "f92a11e97b4844404dd8d12a248e59c5766d19ec9db27efaaf46aef8cbb0f71f"
+      "sha256": "edc216ab5c20c5e9a1004c9169f6ca9ea5ca22d5708d6ba2a168baf06036ddf7"
     },
     {
       "locale": "id",
@@ -242,7 +242,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/id/privacy-policy.html",
       "lang": "id",
       "dir": "ltr",
-      "sha256": "112556eee9f714ef8e4831f5d5721b452d425d19d0679b4dbfb05c0c8138d957"
+      "sha256": "ace062d95ba500349e8c44d7d2d54cc0ea82d7e92f74e5a042d3af4a29f20d26"
     },
     {
       "locale": "it",
@@ -269,7 +269,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/it/privacy-policy.html",
       "lang": "it",
       "dir": "ltr",
-      "sha256": "d39baf457bab0619d82aa304902dea669a14dfd4e6ed188bd62d8962bc5a0ff9"
+      "sha256": "d2bb5793de13e3e2bbabf670de04db2c2d450fbed212ec7f9fb8aad264c2853e"
     },
     {
       "locale": "ja",
@@ -296,7 +296,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/ja/privacy-policy.html",
       "lang": "ja",
       "dir": "ltr",
-      "sha256": "69e0183b29e3ac8fde62965c3197135188c5f6cb4c6ae314af956d072c686deb"
+      "sha256": "8fbb4443e6a6a9b71eb35175ffabd00e182b037b4d72e093e5e85a57808d2b6c"
     },
     {
       "locale": "ko",
@@ -323,7 +323,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/ko/privacy-policy.html",
       "lang": "ko",
       "dir": "ltr",
-      "sha256": "c9170661e9e10591c4c9a675555ad44e3ce45880c072050ceb86e0b9d2234ea7"
+      "sha256": "af34e80e4476a95f2439ecf5f7ec93be1cf6989d31e9389e360312854fc7f890"
     },
     {
       "locale": "pt-BR",
@@ -350,7 +350,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/pt-BR/privacy-policy.html",
       "lang": "pt-BR",
       "dir": "ltr",
-      "sha256": "a27935d5d56950115b1d9145ed02f44ae1e1f3e43e4d27bd53440b451ca1336d"
+      "sha256": "abb822bf208c9313b8de560f40b96045d22c39a52202501ea1c1d35b240c1e40"
     },
     {
       "locale": "es-MX",
@@ -377,7 +377,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/es-MX/privacy-policy.html",
       "lang": "es-MX",
       "dir": "ltr",
-      "sha256": "a5660ff3ae29659558f9f46ea5974867fa79e669555c208989bd4e439ec1d553"
+      "sha256": "16323991307208a3c99f8af50e5163c265255206aa062a3005b85221cbf72295"
     },
     {
       "locale": "es-ES",
@@ -404,7 +404,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/es-ES/privacy-policy.html",
       "lang": "es-ES",
       "dir": "ltr",
-      "sha256": "3878f79139f24f1ca7e8c40800d44078eb1b351b113757f694d849ba3a8306ed"
+      "sha256": "59616924b4cfbee4ad249d9df65fbe0c432132b7c016a5db26608d6274d3802d"
     },
     {
       "locale": "hi",
@@ -431,7 +431,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/hi/privacy-policy.html",
       "lang": "hi",
       "dir": "ltr",
-      "sha256": "71832b66abd0e30367fa91d475e427adeb0dbe4639b6440617ce3fd69216f48b"
+      "sha256": "ff27accbba7f47d56132f6d8d131a770fb6bbb4157b4d060b33ade852743d153"
     },
     {
       "locale": "ru",
@@ -458,7 +458,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/ru/privacy-policy.html",
       "lang": "ru",
       "dir": "ltr",
-      "sha256": "d05459e1c08c7e26ed0d1f4833d76c3375dc148b3b8ee9a9d89e14fab7969cdd"
+      "sha256": "f92a87c3a869f339354fa8fc02ba71f6e70f8fe265b7fa54dac777d18b8df8a1"
     },
     {
       "locale": "pl",
@@ -485,7 +485,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/pl/privacy-policy.html",
       "lang": "pl",
       "dir": "ltr",
-      "sha256": "487670c9d39012991bacce39178f08e08f043f63c87d63751c62620dd17f1a15"
+      "sha256": "9669f66495a604940f15c67e95b012b2943cccccaf1290896434800cecbc8521"
     },
     {
       "locale": "th",
@@ -512,7 +512,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/th/privacy-policy.html",
       "lang": "th",
       "dir": "ltr",
-      "sha256": "448373c0235aec09ae727d43b19ba66ae1cbeb07e32cbbeb6f63e9b0ec0042b8"
+      "sha256": "9205bd4711adf0b4c88bba02cbc29b59420936eead273efa2aa1b308916db0c1"
     },
     {
       "locale": "vi",
@@ -539,7 +539,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/vi/privacy-policy.html",
       "lang": "vi",
       "dir": "ltr",
-      "sha256": "260be6768ca904dc8c867a1cb14694ffca3d64d8299ebf19675249f40cd086b4"
+      "sha256": "ab3d4ad6e97743b03328fe7d5882d900b505885839a5c313f57e21b409b98bbc"
     },
     {
       "locale": "tr",
@@ -566,7 +566,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/tr/privacy-policy.html",
       "lang": "tr",
       "dir": "ltr",
-      "sha256": "79ac6aeb36ec0a02fe3bc9a68775e48fb1407e7d8830801a5461f13ce15a5782"
+      "sha256": "7a7b72a86c1a979df53a4ff62bcb22d921daa2fafb14f7ddbf51b2e266957a94"
     },
     {
       "locale": "he",
@@ -593,7 +593,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/he/privacy-policy.html",
       "lang": "he",
       "dir": "rtl",
-      "sha256": "c7fc17074bcb3e3f0682ca9e2ebda03c66e657312ab605e7ca07228948043698"
+      "sha256": "5b713da7890177bc07b79e76a62296fdf897072d4a4e606f762a404296f9b242"
     },
     {
       "locale": "pt-PT",
@@ -620,7 +620,7 @@
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/pt-PT/privacy-policy.html",
       "lang": "pt-PT",
       "dir": "ltr",
-      "sha256": "e878433ea366beb1b441a836c030b6962c0a9429dfb683a6074c3ad2665eebf6"
+      "sha256": "3d7b8cca16b89dddb4367abdbbb3a1c5405498a1874a3685e4c83bc6a1d65f17"
     }
   ],
   "englishAliases": [
@@ -640,79 +640,79 @@
       "page": "privacy",
       "path": "privacy-policy.html",
       "canonicalURL": "https://jmfhnl.github.io/everwhen-public/en-US/privacy-policy.html",
-      "sha256": "12a868e0198b3fe2c776cf2bf41f82409cea9c0c5309361d25190be9aedc9a34"
+      "sha256": "b2cb5866b36711aa73906090aaec1f3fb78ad512d639aa922930d58228f6ee35"
     }
   ],
   "files": {
     "ar-SA/index.html": "bc85fa80020b3352b2d93957cae16886047ac1e84efc3f2c6fe363cb12e87b44",
-    "ar-SA/privacy-policy.html": "f0b51780f0c37a13b80d5c84b43494723a84fd1932ebe2217cd9cd93c04bebf0",
+    "ar-SA/privacy-policy.html": "d0056d5ebf8cbfe2c5b71d56d1c14d701f8c5dc8a584ef5dfd8c9f7f85dd22b0",
     "ar-SA/support.html": "0cacc1e6a0816062273c7bbfba1efe6692d96cfe835da2dab1226edb931329e1",
     "de-DE/index.html": "c569f1903b66a3209a61e9a9a95832bbcbf9f7e82ae0a004eda187072216bb27",
-    "de-DE/privacy-policy.html": "f92a11e97b4844404dd8d12a248e59c5766d19ec9db27efaaf46aef8cbb0f71f",
+    "de-DE/privacy-policy.html": "edc216ab5c20c5e9a1004c9169f6ca9ea5ca22d5708d6ba2a168baf06036ddf7",
     "de-DE/support.html": "a9479c9eb9ea0903253d0609a39bb514bf9eb81a486fc2d57ae7b2a7419dfe7d",
     "en-US/index.html": "7850adf189615864f94d39f2936645ea62816051d6d2249138bd527a8fdb80c7",
-    "en-US/privacy-policy.html": "3b9f3ace2eea5a75f4ed5ccebb409e4461341f88dce47cdfb16236a849834913",
+    "en-US/privacy-policy.html": "b35bfe0794a2ef6d1731685805c902c96d2832c65051ebca2ef4c60598610bb7",
     "en-US/support.html": "c6de90ccfdd3c4564176c4838e0052d2ac8a81fd4fe40e3f254c0acbe0248467",
     "es-ES/index.html": "17edebe84ca2dbbad058d3b5eed72c59c98c30943e00cbd22ac0d27877524563",
-    "es-ES/privacy-policy.html": "3878f79139f24f1ca7e8c40800d44078eb1b351b113757f694d849ba3a8306ed",
+    "es-ES/privacy-policy.html": "59616924b4cfbee4ad249d9df65fbe0c432132b7c016a5db26608d6274d3802d",
     "es-ES/support.html": "87297c441020f94df8519c4ec550a8b6d4ddcb4ff82202b4581a5dcd5d203fde",
     "es-MX/index.html": "32757d57a0e5c93739f998564b5b1778bcaf6edcbf58ea7208d8a5f07beef61b",
-    "es-MX/privacy-policy.html": "a5660ff3ae29659558f9f46ea5974867fa79e669555c208989bd4e439ec1d553",
+    "es-MX/privacy-policy.html": "16323991307208a3c99f8af50e5163c265255206aa062a3005b85221cbf72295",
     "es-MX/support.html": "36e17ff7a5c79b63c0a6ab0caad5b43fbbc81798144e3d563ed3fc7d331dc6ec",
     "fr-FR/index.html": "bce3ff8e0bc4348c2745ada241f41d93f31fa9d0b8873f8fb3032af8c6e28175",
-    "fr-FR/privacy-policy.html": "6af960a2c21bbba622570af586eb840c6fdf1c8ce3fb79542bcf0acb17491d30",
+    "fr-FR/privacy-policy.html": "e4ea150d2ddbdec1cf63759bfc0097430b4dc981205dac6257738d1df742cfc5",
     "fr-FR/support.html": "12f750aca302f2107d3772732ede99e76e31b3898621b24be88c12cd5a289116",
     "he/index.html": "da0e5caf666da54a8733576342258faf8c2a097c462b771ffa5813f58287df44",
-    "he/privacy-policy.html": "c7fc17074bcb3e3f0682ca9e2ebda03c66e657312ab605e7ca07228948043698",
+    "he/privacy-policy.html": "5b713da7890177bc07b79e76a62296fdf897072d4a4e606f762a404296f9b242",
     "he/support.html": "78a8e0b8b056d244e08c33f541f4444ee541febb0ceecc239eac9bdb913b79ec",
     "hi/index.html": "b9c40cb2b09b65ea85ce020379f594503ad2e43a747ccdb3c76eea6d1d5a00d5",
-    "hi/privacy-policy.html": "71832b66abd0e30367fa91d475e427adeb0dbe4639b6440617ce3fd69216f48b",
+    "hi/privacy-policy.html": "ff27accbba7f47d56132f6d8d131a770fb6bbb4157b4d060b33ade852743d153",
     "hi/support.html": "a2ee4896b3bbb1881ba4a78201f69dbda075ecc565097cfcd2d5e86d13455b5a",
     "id/index.html": "d516c51744336d48b3421216770021d898449e86094427d5a7bafee51d5ead4c",
-    "id/privacy-policy.html": "112556eee9f714ef8e4831f5d5721b452d425d19d0679b4dbfb05c0c8138d957",
+    "id/privacy-policy.html": "ace062d95ba500349e8c44d7d2d54cc0ea82d7e92f74e5a042d3af4a29f20d26",
     "id/support.html": "a9b73fad7597fbe723435eb4068788135ee0db255b3c376721fc95dd969655f5",
     "index.html": "7c767f4aba7c51621e8bd88d182ec00511a69897e0c41218e3a4420248dfefa7",
     "it/index.html": "e097e06868c823bfb47a8b2f1f9438f830d6556bbee8b3ecee379c5233ff73a7",
-    "it/privacy-policy.html": "d39baf457bab0619d82aa304902dea669a14dfd4e6ed188bd62d8962bc5a0ff9",
+    "it/privacy-policy.html": "d2bb5793de13e3e2bbabf670de04db2c2d450fbed212ec7f9fb8aad264c2853e",
     "it/support.html": "f554c2830fc2b2d3e596e62aaebafccee4b65923c6b528b8424dc98509971458",
     "ja/index.html": "08fc5b4cc7427ff7bf27a0264d6296271fa76823032793f0edc1fcac8e9294b3",
-    "ja/privacy-policy.html": "69e0183b29e3ac8fde62965c3197135188c5f6cb4c6ae314af956d072c686deb",
+    "ja/privacy-policy.html": "8fbb4443e6a6a9b71eb35175ffabd00e182b037b4d72e093e5e85a57808d2b6c",
     "ja/support.html": "a152c96aeb17e84143ddb934096f9a24b6f32b3412545d015a2d4e14b04ab9e7",
     "ko/index.html": "a309421db29abbcfa6cfa489780de93615db71eb153f510420c8d85a9158e22d",
-    "ko/privacy-policy.html": "c9170661e9e10591c4c9a675555ad44e3ce45880c072050ceb86e0b9d2234ea7",
+    "ko/privacy-policy.html": "af34e80e4476a95f2439ecf5f7ec93be1cf6989d31e9389e360312854fc7f890",
     "ko/support.html": "313eb87e064019af2e4594fa185ec97cf2a85ce740e12dcd5858bed185d8a40c",
     "nl-NL/index.html": "51ef1599f3c63d08c0c20fcfee3eceb83073f06fee916409dc9b695a2f2e7844",
-    "nl-NL/privacy-policy.html": "7d4443fe146531e908fe90a54f85d79bc1d7c75ac1cbb9e506cca459207395ed",
+    "nl-NL/privacy-policy.html": "30117807339a22490993a423b7c2eb7afe3ef254a8b62119cbc111719f2db7a7",
     "nl-NL/support.html": "8adf11d4edd28a25c310e90978da5c600827f0014b7646053ffda26bb7e94e7f",
     "pl/index.html": "300f822b4055079388c8261a758025867b1aa38b468b89e5ba5eec7af16b7474",
-    "pl/privacy-policy.html": "487670c9d39012991bacce39178f08e08f043f63c87d63751c62620dd17f1a15",
+    "pl/privacy-policy.html": "9669f66495a604940f15c67e95b012b2943cccccaf1290896434800cecbc8521",
     "pl/support.html": "bfc66a75df1f782cc2ff54f838a45c312b7c950d5fc237ebd1616a36c8cb4ed1",
-    "privacy-policy.html": "12a868e0198b3fe2c776cf2bf41f82409cea9c0c5309361d25190be9aedc9a34",
+    "privacy-policy.html": "b2cb5866b36711aa73906090aaec1f3fb78ad512d639aa922930d58228f6ee35",
     "pt-BR/index.html": "11cf5bae543e97664a1154a55390a81e4094edf66f6f802e3710941b612020c3",
-    "pt-BR/privacy-policy.html": "a27935d5d56950115b1d9145ed02f44ae1e1f3e43e4d27bd53440b451ca1336d",
+    "pt-BR/privacy-policy.html": "abb822bf208c9313b8de560f40b96045d22c39a52202501ea1c1d35b240c1e40",
     "pt-BR/support.html": "b1689ebbf1a6f18e25505b432187174f7acd1747d2ed07c12fe76f779aa68211",
     "pt-PT/index.html": "83080374e797859df5b2d877c1730839f162ffc3dc3dc577b1ad783c3f00d178",
-    "pt-PT/privacy-policy.html": "e878433ea366beb1b441a836c030b6962c0a9429dfb683a6074c3ad2665eebf6",
+    "pt-PT/privacy-policy.html": "3d7b8cca16b89dddb4367abdbbb3a1c5405498a1874a3685e4c83bc6a1d65f17",
     "pt-PT/support.html": "3d40d290d9e1779fbaea0e781ee9514be714d452822e3815d5f11c0b43d08588",
     "ru/index.html": "0674da863b41440e825c3d8616957fe6fbf50e53a65e2f02e98f9146c4e38aab",
-    "ru/privacy-policy.html": "d05459e1c08c7e26ed0d1f4833d76c3375dc148b3b8ee9a9d89e14fab7969cdd",
+    "ru/privacy-policy.html": "f92a87c3a869f339354fa8fc02ba71f6e70f8fe265b7fa54dac777d18b8df8a1",
     "ru/support.html": "d7b5b276da57f601eda6f2ef8f09965a9cba18ad372e1a1df515a18b85a55934",
     "styles.css": "c3b213c9cdcdbd111477dec437f8e91c4bcfbac56f5c85e88897dd904dff139b",
     "support.html": "c1c7daf2573c857d81ef5c722a36012a6dc4c08dea920ece9ad281d6bdafa1ea",
     "th/index.html": "a7f2d4ca2e071fb2d2393c83223260c7b5b7d5c18ad518d8dfeeabe5df98e050",
-    "th/privacy-policy.html": "448373c0235aec09ae727d43b19ba66ae1cbeb07e32cbbeb6f63e9b0ec0042b8",
+    "th/privacy-policy.html": "9205bd4711adf0b4c88bba02cbc29b59420936eead273efa2aa1b308916db0c1",
     "th/support.html": "14af86e53c3d4412ccb34a636408a0fbd57ab7cac97b09b5381e712d0ec8a3b0",
     "tr/index.html": "41921624b58e652df337178ca1bfec4100fddf92eed151094ae093a429948bcc",
-    "tr/privacy-policy.html": "79ac6aeb36ec0a02fe3bc9a68775e48fb1407e7d8830801a5461f13ce15a5782",
+    "tr/privacy-policy.html": "7a7b72a86c1a979df53a4ff62bcb22d921daa2fafb14f7ddbf51b2e266957a94",
     "tr/support.html": "2876e2509e373ba8cf071eba1854c3de630e1414a08e4a85f78cbfa32e38a90f",
     "vi/index.html": "161c50b81be15026b446433163f746a34dcd545da92b7da18f1647cbcf92dfb5",
-    "vi/privacy-policy.html": "260be6768ca904dc8c867a1cb14694ffca3d64d8299ebf19675249f40cd086b4",
+    "vi/privacy-policy.html": "ab3d4ad6e97743b03328fe7d5882d900b505885839a5c313f57e21b409b98bbc",
     "vi/support.html": "6a647cfc2aeecf538fb667d69ee04a4734b8b7bbf7eef55c9b3713f25316f558",
     "zh-Hans/index.html": "64bab2519c119e793889e43e221f42ead08ff7001864df5c1a53a71dcff41266",
-    "zh-Hans/privacy-policy.html": "7e43862b0fb4a4fdd4cab6dccee15033908ee80e17bf8a09c6ad2b3016d501b5",
+    "zh-Hans/privacy-policy.html": "3d1a339014b4a237c5397fbe806a9159810e43f372c7332aa069a6c5703c78e3",
     "zh-Hans/support.html": "4475793e955dc1c180d9dfb09a61a51725d5a6b772451992d75b7d7900e2a462",
     "zh-Hant/index.html": "aac8c1333e8174ea18f28cadabe9cf2c424be28ab16d92b3cfabcf2e7e2f4a53",
-    "zh-Hant/privacy-policy.html": "584cd19b40adf5216a38fca6bb4d5ab0d8d07917aa9ed6f868e300ee4f07a931",
+    "zh-Hant/privacy-policy.html": "5bb0f8305703e464abd0126d4297d649ac26e8870cf39afa60f49ac1cdae2833",
     "zh-Hant/support.html": "e3bcd0a517f3325d4a4f504f19d809fecf95dac1b02d24e627cad404e1722cf4"
   }
 }
